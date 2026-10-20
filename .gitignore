@@ -1,0 +1,21 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+# jetbrains
+.idea/
+Documentation/Breakdowns/*
+Documentation/Screenshots/*
+Documentation/Technical Challenges/*
+Documentation/Videos/*
+Documentation/DEVLOG.md
+Documentation/TECHNICAL_OVERVIEW.md
+# Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
