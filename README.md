@@ -1,4 +1,4 @@
-# AudioVisualCombatRework (AVCR)
+# AudioVisualCombatRework (AVCR) / NovoAVCR (New-AVCR)
 
 A **S.T.A.L.K.E.R. 2: Heart of Chornobyl** combat enhancement mod focused on improving the feel of combat through enhanced character reactions, ragdoll physics, animations, audiovisual feedback, and gameplay adjustments while preserving the original atmosphere of the game.
 
@@ -14,7 +14,7 @@ The project focuses on refining combat presentation through:
 - Expanded combat visual feedback.
 - Additional audio and impact improvements.
 
-AVCR is designed to enhance the original S.T.A.L.K.E.R. experience rather than replace it, maintaining the game's atmosphere while adding more detailed combat interactions. With possibilities to have (a lot) more depth if needed through user control.
+(NOVO)AVCR is designed to enhance the original S.T.A.L.K.E.R. experience rather than replace it, maintaining the game's atmosphere while adding more detailed combat interactions. With possibilities to have (a lot) more depth if needed through user control.
 
 Git history begins with AVCR 2.0 development. Earlier versions are preserved through GitHub Releases for archival purposes.
 
@@ -22,7 +22,7 @@ Git history begins with AVCR 2.0 development. Earlier versions are preserved thr
 
 # Design Goals
 
-AudioVisualCombatRework is built around three core principles:
+(Novo)AudioVisualCombatRework is built around four core principles:
 
 - Preserve the original S.T.A.L.K.E.R. 2 combat experience while adding more depth.
 - Improve visual and physical combat feedback to be more visceral.
@@ -57,7 +57,7 @@ Each release contains the packaged mod files required for installation.
 # Installation
 
 1. Download the latest release.
-2. Extract the `AVCR` mod folder from the archive.
+2. Extract the `(Novo)AVCR` mod folder from the archive.
 3. Place the folder into your S.T.A.L.K.E.R. 2 `~mods` directory.
 
 Example:
@@ -149,6 +149,6 @@ See [`CHANGELOG.md`](CHANGELOG.md) for release history and updates.
 
 # Disclaimer
 
-AudioVisualCombatRework is a fan-made modification for **S.T.A.L.K.E.R. 2: Heart of Chornobyl**.
+(Novo)AudioVisualCombatRework is a fan-made modification for **S.T.A.L.K.E.R. 2: Heart of Chornobyl**.
 
 S.T.A.L.K.E.R. 2 and all related assets remain the property of their respective owners.

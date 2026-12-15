@@ -396,3 +396,31 @@ Gun Effects Normal 1.0.0:
 
 # Audio Visual Combat Rework - 3.0.0 Beta 5 (Oct 20th 2026)
 - Removed slowmotion player death for now
+
+---
+
+# Audio Visual Combat Rework - 3.0.0 (Nov 20th 2026)
+- Porting 2.0.0 modular files to combined mod with runtime controls.
+- Added Bloodtrails as first ported module with several user controlled visuals like stain amounts, duration, velocity,...
+- Added Dismemberment as second ported module with several user controlled visuals like stain size, disfigured limb mesh duration, meat part amounts,...
+- Added Impacts - Blood as third ported module with several user controlled visuals like impact mesh size, splatter spawn amount, duration, size,...
+- Added Realistic Death Animations as fourth ported module with several user controlled visuals like entry wound velocity, exit wound stain amount, audio,...
+- minor feature for dismember: 100% guaranteed agonizing audio due to cut of limbs.
+- technical changes related to the 4 modules
+- Almost all body animations reworked in preparation for future updates
+- physics reworked in preparation for future updates
+- Small performance improvements
+- latest bpatch method across all cfg files
+- minimize other modders work needed to create compatibility files for avcr in future
+- small physics adjustments for headshots
+
+---
+
+# Audio Visual Combat Rework - 3.0.1 (Nov 26th 2026)
+- Fixed crashes with zulu and controllers/phantoms (removed npc dead body collision) see NOVOAVCR file for new features and more info
+- Fixed headshot exit wound bloodsplatter having missing decals and portraying squares on occasion with RDA module (due to separation of main file, main file is no issue)
+
+---
+
+# Audio Visual Combat Rework - 4.0.0 Alpha 1 (Nov 26th 2026)
+- Initial release (Dead body collision, NPC Hit reactions)
